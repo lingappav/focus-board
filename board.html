@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workboard · Engineering 2027–2030</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="eng">
+  <script src="nav.js"></script>
+  <header class="top">
+    <div class="brand">
+      <h1 class="ed" contenteditable="plaintext-only" data-field="board.title" data-single spellcheck="false"></h1>
+      <p class="ed sub" contenteditable="plaintext-only" data-field="board.subtitle" data-placeholder="One line that keeps you honest…"></p>
+    </div>
+    <div class="top-stats" id="stats"></div>
+    <div class="top-actions">
+      <span class="saved" id="saved" aria-live="polite"></span>
+      <button class="btn" id="exportBtn" title="Download your board as a JSON file">Export</button>
+      <label class="btn" title="Load a board from a JSON file">Import<input type="file" id="importInput" accept="application/json,.json" hidden></label>
+      <button class="btn ghost" id="resetBtn" title="Replace everything with the starter template">Reset</button>
+    </div>
+  </header>
+
+  <section class="overview">
+    <div class="timeline" id="timeline"></div>
+    <div class="keydates" id="keydates"></div>
+  </section>
+
+  <main id="lanes"></main>
+
+  <footer class="foot">
+    Saved in this browser automatically. Use <b>Export</b> to keep a backup file, and <b>Import</b> to load it on another machine.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* Flow charts, trees and the 90-day plan (loaded after eb1a.css). */
+/* story */
+.story { max-width: 74ch; font-size: 18px; line-height: 1.65; }
+.story h3 { font-family: var(--sans); font-size: 14px; color: var(--accent-ink); margin: 26px 0 6px; }
+.story p { max-width: none; margin: 0 0 12px; }
+.story .yr { font-family: var(--sans); font-size: 14px; color: var(--ink-3); font-weight: 600; margin-left: 6px; letter-spacing: 0; text-transform: none; }
+
+/* flow chart (vertical rail) */
+.flow { position: relative; padding-left: 34px; margin-top: 8px; }
+.flow::before { content: ""; position: absolute; left: 11px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
+.flow .yr-label {
+  position: relative; margin: 22px 0 10px -34px; display: inline-block; font-size: 14px; font-weight: 800;
+  background: var(--raised); border: 1px solid var(--line-strong); color: var(--ink); padding: 3px 10px; border-radius: 99px;
+}
+.flow .yr-label:first-child { margin-top: 0; }
+.node {
+  position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 10px;
+  box-shadow: var(--shadow); max-width: 860px;
+}
+.node::before {
+  content: ""; position: absolute; left: -29px; top: 14px; width: 12px; height: 12px; border-radius: 50%;
+  background: var(--accent); box-shadow: 0 0 0 3px var(--bg);
+}
+.node .when { font-size: 14px; font-weight: 700; color: var(--accent-ink); }
+.node .what { font-weight: 600; }
+.node .why { font-size: 14px; color: var(--ink-2); margin-top: 2px; }
+.node .tags { margin-top: 6px; display: flex; gap: 4px; flex-wrap: wrap; }
+.node .tags .pill { font-size: 14px; }
+.node.gate { border: 2px solid var(--accent); }
+.node.gate::before { border-radius: 2px; transform: rotate(45deg); width: 13px; height: 13px; left: -30px; background: var(--raised); border: 2px solid var(--accent); box-shadow: 0 0 0 3px var(--bg); }
+.node.gate > .when::before { content: "Decision: "; }
+.node.end { background: var(--accent-soft); border: 2px solid var(--accent); }
+.node.end::before { background: var(--goal); }
+.branches { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 8px; }
+.branches.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 800px) { .branches, .branches.three { grid-template-columns: 1fr; } }
+.branch { border-radius: 10px; padding: 8px 10px; font-size: 14px; background: var(--raised); border: 1px solid var(--line-2); }
+.branch b { display: block; font-size: 14px; margin-bottom: 2px; }
+.branch.yes b { color: var(--ok-ink); }
+.branch.no b { color: var(--bad-ink); }
+.branch.alt b { color: var(--warn-ink); }
+
+/* tree (hub) */
+.tree { display: grid; grid-template-columns: 170px repeat(3, minmax(0, 1fr)); gap: 10px; align-items: stretch; font-size: 14px; }
+.tree .h { font-size: 14px; font-weight: 700; color: var(--ink-3); padding: 0 2px 2px; }
+.tree .row-h { font-weight: 700; display: flex; align-items: center; }
+.tree .cell { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.tree .cell.a { border-left: 4px solid var(--eng); } .tree .cell.b { border-left: 4px solid var(--passion); } .tree .cell.c { border-left: 4px solid var(--politics); }
+.tree .cell.muted { color: var(--ink-3); background: transparent; border-style: dashed; }
+@media (max-width: 900px) { .tree { grid-template-columns: 1fr; } .tree .h { display: none; } }
+
+/* questions */
+.qlist { counter-reset: q; list-style: none; padding: 0; margin: 0; max-width: 900px; }
+.qlist li { counter-increment: q; position: relative; padding: 10px 14px 10px 46px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; }
+.qlist li::before { content: counter(q); position: absolute; left: 12px; top: 10px; width: 24px; height: 24px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; font-size: 14px; display: grid; place-items: center; }
+.qlist li b { display: block; }
+
+/* 90-day sprint */
+.sprint { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 1100px) { .sprint { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .sprint { grid-template-columns: 1fr; } }
+.sprint .phase { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; box-shadow: var(--shadow); border-top: 4px solid var(--accent); }
+.sprint .days { font-size: 14px; font-weight: 800; color: var(--accent-ink); }
+.sprint h4 { margin: 2px 0 8px; font-size: 15px; }
+.sprint ul { margin: 0; padding-left: 16px; font-size: 14px; }
+.sprint li { margin-bottom: 4px; }
+
+.dream td:nth-child(3) { color: var(--ink-2); }
+.verdict-ok { color: var(--ok-ink); font-weight: 600; }
+.verdict-warn { color: var(--warn-ink); font-weight: 600; }
+.verdict-bad { color: var(--bad-ink); font-weight: 600; }

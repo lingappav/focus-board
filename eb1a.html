@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EB-1A Case Lab · Trading technology · 2027–2028</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="eb1a.css">
+</head>
+<body class="eng">
+
+<script src="nav.js"></script>
+
+<div class="layout">
+  <aside class="toc">
+    <p>On this page</p>
+    <ol>
+      <li><a href="#bottom-line">1 · Bottom line</a></li>
+      <li><a href="#climate">2 · The 2026 climate</a></li>
+      <li><a href="#resume-today">3 · Your resume today</a></li>
+      <li><a href="#niche">4 · Your niche</a></li>
+      <li><a href="#fidelity">5 · Fidelity path</a></li>
+      <li><a href="#masters">6 · Masters path</a></li>
+      <li><a href="#criteria">7 · All 10 criteria</a></li>
+      <li><a href="#cases">8 · Reference cases</a></li>
+      <li><a href="#future-resume">9 · Future resume 2028</a></li>
+      <li><a href="#tasks">10 · Tasks to Dec 2028</a></li>
+      <li><a href="#template">11 · Petition template</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ol>
+  </aside>
+
+  <main>
+    <div class="hero">
+      <h1>EB-1A Case Lab: a trading-technology case, approved by end of 2028</h1>
+      <p class="dek">A petition reviewer's read of your resume, your Fidelity path and your masters. It covers all ten criteria, real cases to learn from, the resume to have by 2028, the tasks to get there, and a petition skeleton built around the reasons cases are being denied in 2026.</p>
+      <p class="disclaimer"><b>Not legal advice.</b> I'm not an attorney. This is a planning and drafting aid built from the regulations and from law-firm and AAO summaries read on 8 Dec 2026. An immigration attorney should review the strategy and file the petition. Anything <span class="ph">highlighted in brackets</span> is a target you still have to earn, not a fact.</p>
+      <div class="meter-wrap"><span id="taskCount">0 / 0 tasks</span><div class="meter"><span id="taskMeter" style="width:0%"></span></div><a href="#tasks">See the tasks</a></div>
+    </div>
+
+    <!-- 1 ------------------------------------------------------------ -->
+    <section class="block" id="bottom-line">
+      <h2><span class="num">1</span>Bottom line</h2>
+      <p class="lede">On paper, your resume today meets <b>none</b> of the ten criteria. The work behind it is strong raw material, though. You build pro-trader tools (Margin What-If, Quick Locates, Advanced Analytics, a security screener) that compete with Interactive Brokers on a platform with tens of millions of users. Two years is enough to build a <b>5-criteria case</b>, but only if you start in Q1 2027 and spread the evidence across both years.</p>
+
+      <div class="grid-3">
+        <div class="panel kpi"><div class="k">Core 5: build all of these</div><div class="v">Judging · Scholarly articles · Leading/critical role · High salary · Original contributions<small>Five, so that losing one or two at review still leaves the three you need.</small></div></div>
+        <div class="panel kpi"><div class="k">Stretch 2: pursue when the chance appears</div><div class="v">Published material about you · Awards<small>Team awards now count (Oct 2024 Policy Manual update), so a Trader+ team award could serve.</small></div></div>
+        <div class="panel kpi"><div class="k">Filing plan</div><div class="v">Freeze evidence Apr 2028 → file Jun 2028 with premium processing → approved I-140 by Dec 2028<small>June leaves room for a stronger second filing in Q4 2028 if the first is denied.</small></div></div>
+      </div>
+
+      <h3>Five things in your current plan docs to correct</h3>
+      <ul class="tight">
+        <li><b>EB-1A has 10 criteria, not 8.</b> Eight is the O-1A count. You need 3 of the 10, plus a "final merits" finding of sustained acclaim (<i>Kazarian</i>, section 11).</li>
+        <li><b>EB-1A premium processing takes 15 business days, not 45.</b> Your Focus Plan's 45-day figure applies to EB-1C and NIW.</li>
+        <li><b>A Jan–Feb 2028 filing is too early for you.</b> All evidence would have to exist by Dec 2027, before your first masters research matures. June 2028 keeps the Fall 2027 and Spring 2028 work in the file and still leaves time for a second attempt in 2028.</li>
+        <li><b>Your Fidelity start date conflicts.</b> The resume says Feb 2024, and your plan docs say Feb 2023. USCIS compares dates across your H-1B, I-140 and EB-1A filings. Fix this first.</li>
+        <li><b>EB-1A requires that you continue working in your field in the US.</b> Your plan has you moving to India in May 2030. The statement of plans must be truthful, so raise this with the attorney at the first consult, before building the case around a 2028 filing.</li>
+      </ul>
+    </section>
+
+    <!-- 2 ------------------------------------------------------------ -->
+    <section class="block" id="climate">
+      <h2><span class="num">2</span>The 2026 climate: approval odds have halved</h2>
+      <p class="lede">The statute and regulations haven't changed, but adjudication has become stricter. Plan as if your first filing could be denied without any warning RFE.</p>
+
+      <div class="grid-2">
+        <div class="panel chart-panel">
+          <p class="chart-title">EB-1A I-140 approval rate by quarter</p>
+          <p class="chart-sub">Percent of decisions that were approvals, FY2025 Q1 to FY2026 Q3 (Oct 2024 to Jun 2026)</p>
+          <div class="chart" id="rateChart" role="img" aria-label="EB-1A approval rate fell from 74.7% in FY2025 Q1 to 32.2% in FY2026 Q3"></div>
+          <details class="tableview">
+            <summary>Show as table</summary>
+            <table>
+              <thead><tr><th>Quarter</th><th>Approval rate</th></tr></thead>
+              <tbody id="rateTable"></tbody>
+            </table>
+          </details>
+          <p class="chart-sub" style="margin-top:8px">USCIS quarterly I-140 data as reported by Shihab Burke LLC and WeGreened. I did not check it against the USCIS release directly.</p>
+        </div>
+        <div class="panel">
+          <ul class="tight" style="margin:0">
+            <li><b>FY2026 Q3: 1,348 approvals against 2,832 denials</b>, about two denials for every approval. EB-2 NIW now approves at a higher rate (55.3%) than EB-1A.</li>
+            <li><b>Policy Alert PA-2026-05, 5 Aug 2026:</b> officers can now deny without first issuing an RFE or NOID, and RFE response windows are reportedly about 30 days. <i>Your file has to be approvable on day one, and your RFE kit has to exist before you file.</i></li>
+            <li><b>Oct 2024 Policy Manual update:</b> team awards can count as awards, past memberships can count, and published material no longer has to show the value of your work.</li>
+            <li><b>What the AAO keeps saying in 2026:</b> activity is not significance. Reviews, papers and job titles are activity. Adoption, citations and use across the field are significance. Several 2026 appeals met three criteria and still failed final merits.</li>
+            <li><b>Premium processing</b> costs about $2,965 since Mar 2026. Sources differ, so check the fee when you file.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout"><b>What this means for you</b>Aim for five criteria, each backed by documents that prove themselves without a letter's help. Treat final merits as the real test: sustained, independent and top-of-field.</div>
+    </section>
+
+    <!-- 3 ------------------------------------------------------------ -->
+    <section class="block" id="resume-today">
+      <h2><span class="num">3</span>Your resume today, read the way a USCIS officer would</h2>
+      <p class="lede">Read from <i>Vishwa Shambhulingappa_Resume.md</i> (Dec 2026). The .pages version may have more detail, especially on earlier employers.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Section</th><th>What it says</th><th>How an officer reads it</th><th>Fix</th></tr></thead>
+          <tbody>
+            <tr><td class="nowrap"><b>Summary</b></td><td>15 years; a list of technologies (C#, .NET, WPF, Angular, Spring Boot…)</td><td>An experienced engineer. Years of experience and skill lists don't count toward any criterion.</td><td>Lead with your niche and your measured impact (section 9).</td></tr>
+            <tr><td class="nowrap"><b>Fidelity</b></td><td>Trader+, 50M+ users, a ~200K-user desktop pro segment, IBKR as the competitor, modules you were "instrumental in". The sentence is unfinished.</td><td>Your strongest raw material, but it has no numbers, no scope and nothing showing what depended on you.</td><td>For each module: what you owned, usage, measured outcome, and who confirms it.</td></tr>
+            <tr><td class="nowrap"><b>Earlier roles</b></td><td>Not in this version</td><td>Sustained acclaim needs a history. A gap reads as "recent".</td><td>Add each role with one or two impact lines.</td></tr>
+            <tr><td class="nowrap"><b>Papers, reviews, talks, patents, press, awards</b></td><td>None</td><td>Nothing yet for 7 of the 8 criteria that apply to you.</td><td>This is the gap sections 7 and 10 close.</td></tr>
+            <tr><td class="nowrap"><b>Education</b></td><td>B.E. ECE, VTU 2010</td><td>Fine. Degrees aren't an EB-1A criterion.</td><td>The MS adds domain credibility and faculty co-authors, not points.</td></tr>
+            <tr><td class="nowrap"><b>Dates</b></td><td>Fidelity "Feb 2024 – Now"</td><td>Your plan docs say Feb 2023.</td><td>Make every document match your H-1B record.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4 ------------------------------------------------------------ -->
+    <section class="block" id="niche">
+      <h2><span class="num">4</span>Your niche in the trading world</h2>
+      <p class="lede">USCIS judges acclaim against your <b>field</b>. You can't win by defining a field so narrow that you're the only person in it, and the AAO rejects artificially narrow fields. So define an honest field, and use the niche to show why your contributions are original.</p>
+
+      <div class="grid-2">
+        <div class="panel"><div class="k" style="font-size:14px;font-weight:700;color:var(--ink-3)">Field (what the petition claims)</div><p style="margin:6px 0 0;font-weight:600">Software engineering for securities trading platforms (financial technology)</p></div>
+        <div class="panel"><div class="k" style="font-size:14px;font-weight:700;color:var(--ink-3)">Niche (what makes your work original)</div><p style="margin:6px 0 0;font-weight:600">Real-time pre-trade risk, margin and short-sale analytics for professional traders on a retail brokerage platform, extended with AI</p></div>
+      </div>
+
+      <h3>Recommended niche statement</h3>
+      <p class="niche-statement">"I design and build real-time risk, margin and short-sale analytics that give professional traders on a retail brokerage platform pre-trade decision tools that were once available mainly on institutional platforms, and I am extending them with machine learning."</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Option</th><th>Strength</th><th>Risk</th><th>Verdict</th></tr></thead>
+          <tbody>
+            <tr><td><b>A. Risk, margin and short-sale analytics for pro traders</b> (+ AI)</td><td>Matches what you already ship. Gives clear metrics (margin calls avoided, locate time). FTEC courses 6331 and 6334 feed it directly.</td><td>Needs proof of impact outside Fidelity: reviews of the platform, papers, independent letters.</td><td><span class="pill ok">Recommended</span></td></tr>
+            <tr><td><b>B. Short-sale locate and securities-lending tooling only</b></td><td>Very specific</td><td>Too narrow: it reads as an artificial field, and the pool of independent experts is small.</td><td><span class="pill warn">Use as one contribution</span></td></tr>
+            <tr><td><b>C. AI copilots for active-trader platforms</b></td><td>Fashionable, with good press potential</td><td>Your evidence would arrive late in 2028 and compete with a crowded AI field.</td><td><span class="pill warn">Use as the 2028 extension of A</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>The proof chain: how one piece of work becomes evidence</h3>
+      <div class="panel chain" style="padding:0">
+        <div><h4>Work at Fidelity</h4><ul><li>Margin What-If engine</li><li>Quick Locates</li><li>Advanced Analytics and screener</li><li>AI feature (2027)</li></ul></div>
+        <div><h4>Proof you capture</h4><ul><li>Usage and adoption numbers</li><li>Before and after metrics</li><li>Invention disclosure, then patent</li><li>External reviews of the platform</li></ul></div>
+        <div><h4>What you publish</h4><ul><li>Paper on real-time margin computation (synthetic data)</li><li>Faculty paper on ML for margin-call risk</li><li>Conference talk</li><li>Trade-press feature</li></ul></div>
+        <div><h4>Criteria it feeds</h4><ul><li>Original contributions</li><li>Scholarly articles</li><li>Leading or critical role</li><li>Published material about you</li></ul></div>
+      </div>
+      <div class="callout warn"><b>Clear everything with Fidelity first</b>Papers, talks and press about Trader+ need Fidelity's approval for outside activity and public communications. Use public or synthetic data only. An unapproved disclosure is a career risk and makes the evidence unusable.</div>
+    </section>
+
+    <!-- 5 ------------------------------------------------------------ -->
+    <section class="block" id="fidelity">
+      <h2><span class="num">5</span>Fidelity path: L5 → L6 → L7 as evidence</h2>
+      <p class="lede">Each promotion is also an exhibit. The leading or critical role criterion is where 2026 cases fail most often: a team size with no context, or letters that praise without specifics.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Level and window</th><th>Scope to win</th><th>Evidence it produces</th><th>Criteria</th></tr></thead>
+          <tbody>
+            <tr><td class="nowrap"><b>L5 Senior</b><span class="sub">now – 2027</span></td><td>Named owner of one module (margin or risk). Ship one AI feature with a measured result. Mentor two engineers.</td><td>2027 goals document naming you; impact log; usage dashboards; invention disclosure.</td><td><span class="pill core">Critical role</span> <span class="pill core">Original</span></td></tr>
+            <tr><td class="nowrap"><b>L6</b><span class="sub">end 2027 – mid 2028</span></td><td>Own the risk and margin area across teams. Decisions on roadmap and architecture. Direct reports or a formal technical-lead charter.</td><td>Promotion letter; org chart placing your area inside Fidelity; VP letter; L6 pay for the salary comparison.</td><td><span class="pill core">Critical role</span> <span class="pill core">High salary</span></td></tr>
+            <tr><td class="nowrap"><b>L7 Principal or EM</b><span class="sub">2029 – 2030</span></td><td>Org-wide strategy that others adopt, or a manager of managers.</td><td>Comes after the 2028 filing. It sustains your acclaim and supports EB-1C later.</td><td><span class="pill stretch">Final merits</span> <span class="pill career">EB-1C</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>What the critical-role letters must say (the 2026 AAO standard)</h3>
+      <ul class="tight">
+        <li><b>Where the role sits:</b> how many teams and engineers Trader+ has, where your area fits, and what revenue, assets or user base depends on it. One 2026 dismissal had a team of 35 and still failed because the team wasn't placed in the wider organization.</li>
+        <li><b>What depended on you,</b> with a counterfactual: "without Vishwa's design of X, Fidelity could not have Y by Z."</li>
+        <li><b>Numbers someone else can verify:</b> usage, latency, error rates, calls avoided, parity with IBKR features.</li>
+        <li><b>Fidelity's reputation:</b> public rankings, its scale, and awards for the platform. Officers expect the organization to be shown as distinguished, not assumed.</li>
+        <li><b>A senior signer:</b> VP or above, describing first-hand knowledge in their own words. A letter you drafted reads like one.</li>
+      </ul>
+    </section>
+
+    <!-- 6 ------------------------------------------------------------ -->
+    <section class="block" id="masters">
+      <h2><span class="num">6</span>Masters path: turn courses into exhibits</h2>
+      <p class="lede">The degree earns no criterion points itself. Its value is faculty co-authors, research on public data, and a domain vocabulary that makes your letters credible. Only two terms (Fall 2027, Spring 2028) come before a June 2028 filing, so start the research in your first term.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>FTEC course</th><th>Trader+ problem</th><th>Artifact to produce</th><th>Criteria</th></tr></thead>
+          <tbody>
+            <tr><td><b>6331 Risk Evaluation &amp; Management</b></td><td>Stress tests for margin accounts; concentration risk</td><td>Paper with faculty: stress-testing pro-trader margin accounts on public data</td><td><span class="pill core">Articles</span> <span class="pill core">Original</span></td></tr>
+            <tr><td><b>6334 Financial Applications of ML</b></td><td>Margin-call probability; short-squeeze signal</td><td>Workshop paper or SSRN working paper, plus open-source code</td><td><span class="pill core">Articles</span> <span class="pill stretch">Citations</span></td></tr>
+            <tr><td><b>6313 Cloud Computing &amp; Data Engineering</b></td><td>Real-time risk pipeline at desktop-client scale</td><td>Engineering paper or conference talk on low-latency margin recomputation</td><td><span class="pill core">Articles</span> <span class="pill core">Critical role</span></td></tr>
+            <tr><td><b>6319 Foundations of ML · 6320 Statistics</b></td><td>Validating models and backtests</td><td>The methods sections of the papers above</td><td><span class="pill skip">Supporting</span></td></tr>
+            <tr><td><b>6310 Financial Information &amp; Analytics</b></td><td>Screener and analytics, AI layer</td><td>Talk or demo; ties to the 2027 AI feature</td><td><span class="pill stretch">Published material</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="tight" style="margin-top:12px">
+        <li><b>Judging through the university:</b> graduate-level fintech case competitions are acceptable but weak. National hackathons and conference program committees are worth more. One 2026 case lost judging because the panel included a graduate TA and another because the competition was a high school one.</li>
+        <li><b>Who counts as independent:</b> faculty co-authors can describe your work, but they aren't independent. Independent experts are people who know you only through your papers, reviews or talks.</li>
+        <li><b>Course numbers</b> are from the 2026 catalog. The program director builds each student's plan, so confirm which courses run in Fall 2027.</li>
+      </ul>
+    </section>
+
+    <!-- 7 ------------------------------------------------------------ -->
+    <section class="block" id="criteria">
+      <h2><span class="num">7</span>All 10 criteria, one by one</h2>
+      <p class="lede">8 C.F.R. § 204.5(h)(3)(i)–(x). Set your own status in each row; it saves in this browser. The "Today" column is my reading of your resume.</p>
+      <div class="score-head">
+        <div class="score-count"><b id="docCount">0</b> of 10 documented or strong · target <b>5</b> by Apr 2028</div>
+        <div class="meter" style="width:180px"><span id="docMeter" style="width:0%"></span></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Criterion</th><th>Priority</th><th>Today</th><th>Your status</th><th>How to build it by Apr 2028</th><th>2026 denial trap</th></tr></thead>
+          <tbody>
+            <tr data-crit="awards"><td>i</td><td><b>Lesser national or international prizes or awards</b></td><td><span class="pill stretch">Stretch</span></td><td>None</td><td><select class="status" data-key="awards"></select></td><td>A best-paper award; a win at a national fintech hackathon; a Trader+ team award from a recognized industry body that names the team. Collect the selection criteria, number of entrants and press about the award.</td><td>Internal Fidelity awards, finalist certificates and pay-to-enter vanity awards are routinely rejected.</td></tr>
+            <tr data-crit="membership"><td>ii</td><td><b>Membership requiring outstanding achievement</b></td><td><span class="pill skip">Low</span></td><td>None</td><td><select class="status" data-key="membership"></select></td><td>Join IEEE and ACM for access and credibility, not to claim this criterion. Revisit only if a body that judges outstanding achievement invites you.</td><td>IEEE Senior Member is contested and Forbes councils are disputed. Paid memberships hurt credibility at final merits.</td></tr>
+            <tr data-crit="press"><td>iii</td><td><b>Published material about you</b> in professional or major trade publications</td><td><span class="pill stretch">Stretch</span></td><td>None</td><td><select class="status" data-key="press"></select></td><td>Two or three features or interviews in financial-tech trade media, through Fidelity PR, about features you led. Each must be about you, with title, date and author, plus circulation data.</td><td>A single 2025 article sank one 2026 case. Passing mentions and company press releases don't count.</td></tr>
+            <tr data-crit="judging"><td>iv</td><td><b>Judging the work of others</b></td><td><span class="pill core">Core</span></td><td>None</td><td><select class="status" data-key="judging"></select></td><td>30+ completed reviews for recognized fintech and ML venues (e.g., ACM ICAIF, IEEE CIFEr, journals), spread over 2027–28. One program-committee seat. Judge one or two national hackathons.</td><td>An invitation without proof of completed reviews; low-prestige panels. Keep every confirmation email and reviewer-dashboard screenshot.</td></tr>
+            <tr data-crit="original"><td>v</td><td><b>Original contributions of major significance</b></td><td><span class="pill core">Core</span></td><td>Raw material, undocumented</td><td><select class="status" data-key="original"></select></td><td>Margin What-If and Quick Locates: adoption numbers, before and after metrics, feature parity with IBKR described in external platform reviews, patent filings, open-source code on public data with downloads, and 3+ independent expert letters about field-level impact.</td><td>The hardest criterion. "Internal adoption is not field adoption." Letters that assert significance without showing it fail.</td></tr>
+            <tr data-crit="articles"><td>vi</td><td><b>Authorship of scholarly articles</b></td><td><span class="pill core">Core</span></td><td>None</td><td><select class="status" data-key="articles"></select></td><td>Three or four pieces: one engineering paper (2027), one faculty paper (2028), one SSRN working paper; peer-reviewed venues where possible. Track citations on Google Scholar.</td><td>Predatory journals with inflated impact factors; blog posts; every paper in the same short window. Spread them from 2027.</td></tr>
+            <tr class="crit-na" data-crit="exhibitions"><td>vii</td><td>Display at artistic exhibitions</td><td><span class="pill skip">N/A</span></td><td>N/A</td><td><select class="status" data-key="exhibitions"></select></td><td>Doesn't apply to engineering. Non-artistic "exhibitions" count only as comparable evidence.</td><td>—</td></tr>
+            <tr data-crit="role"><td>viii</td><td><b>Leading or critical role for a distinguished organization</b></td><td><span class="pill core">Core</span></td><td>Partial (role exists)</td><td><select class="status" data-key="role"></select></td><td>Section 5: L6 scope, org chart, VP letter with a counterfactual, evidence that Fidelity is distinguished.</td><td>Team size without org context; titles instead of impact; letters with no specifics.</td></tr>
+            <tr data-crit="salary"><td>ix</td><td><b>High salary or remuneration</b> relative to others in the field</td><td><span class="pill core">Core</span></td><td>Unknown, check</td><td><select class="status" data-key="salary"></select></td><td>W-2s plus L6 offer. Compare with the <i>same level</i> in Dallas–Fort Worth: OFLC wage level IV, BLS 90th percentile, and a credible survey. Include total compensation.</td><td>Wrong comparison group (a manager compared with non-managers); Glassdoor printouts; BLS data alone.</td></tr>
+            <tr class="crit-na" data-crit="performing"><td>x</td><td>Commercial success in the performing arts</td><td><span class="pill skip">N/A</span></td><td>N/A</td><td><select class="status" data-key="performing"></select></td><td>Doesn't apply. Your novels don't count, because they're outside your field.</td><td>—</td></tr>
+            <tr class="final"><td>★</td><td><b>Final merits</b>: sustained national or international acclaim, among the small percentage at the top</td><td><span class="pill core">Decides it</span></td><td>Not yet</td><td>—</td><td>Evidence across 2026–2028, not one burst; at least half the letters independent; comparisons with the top of the field, not average peers; citations and adoption beyond Fidelity.</td><td>Three criteria met but no sustained acclaim. This was the most common 2026 dismissal.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:10px;font-size:15px;color:var(--ink-2)"><b>Comparable evidence</b> (8 C.F.R. § 204.5(h)(4)): if a criterion "does not readily apply" to your occupation, other evidence of equal weight can be offered. Use it sparingly, with your attorney. It doesn't make up for weak core evidence.</p>
+    </section>
+
+    <!-- 8 ------------------------------------------------------------ -->
+    <section class="block" id="cases">
+      <h2><span class="num">8</span>Reference cases</h2>
+      <p class="lede">I found no published approval for a brokerage trading-platform engineer exactly like you. Case A is the closest. Approved cases are law-firm marketing and self-reported; the 2026 dismissals come from AAO decisions as summarized by a petition-writing service.</p>
+      <div class="grid-2">
+        <div class="panel case">
+          <div><span class="pill ok">Approved · no RFE · 11 business days</span></div>
+          <h4>A. Senior fintech engineer, payments and blockchain</h4>
+          <div class="meta">Peng Law, Jul 2025 · MS Computer Science, 8 years, no PhD, few publications</div>
+          <dl>
+            <dt>Original</dt><dd>3 US patents; verification technology adopted by several major banks</dd>
+            <dt>Critical role</dt><dd>Core architect of a flagship rebuild; team grew from 5 to 30</dd>
+            <dt>Salary</dt><dd>Top 5% for occupation and area</dd>
+            <dt>Judging</dt><dd>Reviewer for several technology conferences</dd>
+            <dt>Letters</dt><dd>6, of which 4 independent: two CTOs at competitors, a regulation scholar, an open-source contributor</dd>
+          </dl>
+          <div class="lesson">Your closest analogue. Adoption <i>outside</i> the company plus independent letters carried it, not paper count.</div>
+        </div>
+        <div class="panel case">
+          <div><span class="pill ok">Approved · no RFE</span></div>
+          <h4>B. Principal engineer, ~20 years in fintech and e-commerce, from India</h4>
+          <div class="meta">Lisonbee Immigration Law, Sep 2024 · MS Information Management</div>
+          <dl>
+            <dt>Judging</dt><dd>Nearly 400 peer reviews across 45 conferences and journals</dd>
+            <dt>Articles, talks</dt><dd>Many academic articles; spoke at several AI and ML conferences</dd>
+            <dt>Original</dt><dd>A browser product with more than 1 billion downloads, reviewed in major media</dd>
+            <dt>Critical role</dt><dd>Leading roles at three billion-dollar companies</dd>
+          </dl>
+          <div class="lesson">The high end. Judging at scale is buildable. Start reviewing in Q1 2027 so the volume adds up.</div>
+        </div>
+        <div class="panel case">
+          <div><span class="pill warn">Denied 2024 → AAO withdrew denial and remanded</span></div>
+          <h4>C. Software engineer, ad-pacing for an online marketplace</h4>
+          <div class="meta">Writewing, May 2025 · denied at the Nebraska Service Center</div>
+          <dl>
+            <dt>Salary</dt><dd>Top 10% for software developers in the region; wage data and pay stubs. Accepted on appeal</dd>
+            <dt>Critical role</dt><dd>Led the ad-products team; tools used by major brands; TechCrunch coverage; executive letters. Accepted</dd>
+            <dt>Articles</dt><dd>Papers in technical journals, cited by others. Accepted</dd>
+          </dl>
+          <div class="lesson">Argue impact, not titles. External media can corroborate a critical role. Match the salary comparison to your level.</div>
+        </div>
+        <div class="panel case">
+          <div><span class="pill warn">Approved · 6 criteria claimed · copy with care</span></div>
+          <h4>D. VP of solutions engineering, $350K total compensation</h4>
+          <div class="meta">OpenSphere · MS Telecommunications, Ivy League</div>
+          <dl>
+            <dt>Strong</dt><dd>Revenue from $1M to $30M+; 25+ IEEE manuscript reviews; CES Innovation Awards judge; BLS 90th-percentile salary comparison</dd>
+            <dt>Weak</dt><dd>Forbes Technology Council membership; journals advertising very high "impact factors"; paid-style award judging</dd>
+          </dl>
+          <div class="lesson">Shows the breadth that works. Its pay-to-play-adjacent items are exactly what 2026 adjudicators discount, so don't copy those.</div>
+        </div>
+        <div class="panel case" style="grid-column:1/-1">
+          <div><span class="pill bad">Dismissed by the AAO in 2026: warnings</span></div>
+          <h4>E. Three 2026 dismissals close to your profile</h4>
+          <dl>
+            <dt>AVP, information security</dt><dd>3 criteria accepted (judging, leading role, salary), then <b>failed final merits</b>: a graduate TA sat on the judging panel, all 14 articles fell in 2024–2025, and only one press article existed.</dd>
+            <dt>Director of SRE</dt><dd>0 criteria accepted on appeal, though the first-level office had granted 2: judged a high school competition; a team of 35 and $1.7M in savings weren't tied to the org structure; membership date unclear.</dd>
+            <dt>Software engineer in test</dt><dd>Fewer than 3 criteria and no sustained acclaim.</dd>
+          </dl>
+          <div class="lesson">Spread your evidence over years. Judge at a level that is clearly prestigious. Place your team inside Fidelity with numbers.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 ------------------------------------------------------------ -->
+    <section class="block" id="future-resume">
+      <h2><span class="num">9</span>Future resume, mid-2028</h2>
+      <p class="lede">This is what the resume should be able to say at evidence freeze. Each highlighted placeholder needs a document behind it in the exhibit binder. If a line can't be proven, it comes off.</p>
+      <div class="doc-tools">
+        <button class="btn" data-copy="resumeDoc">Copy as text</button>
+        <span class="copied" id="resumeDoc-copied"></span>
+      </div>
+      <article class="paper" id="resumeDoc">
+        <p class="name">Vishwa Shambhulingappa</p>
+        <p class="tagline"><span class="ph">[L6 title, e.g., Lead Software Engineer]</span> · Trading platforms: risk, margin and short-sale analytics · Fidelity Investments · Dallas, TX</p>
+        <p class="tagline">LinkedIn · Google Scholar · ORCID · SSRN</p>
+
+        <h3>Profile</h3>
+        <p>Engineer who builds real-time risk, margin and short-sale analytics for professional traders on Fidelity Trader+, a platform serving <span class="ph">[50M+]</span> customers. Technical lead for <span class="ph">[Margin What-If, Quick Locates and Advanced Analytics]</span> used by <span class="ph">[~200K]</span> desktop pro users. 16 years building large-scale distributed systems. Author of <span class="ph">[3]</span> papers on trading-platform risk computation, reviewer for <span class="ph">[IEEE and ACM fintech venues]</span>, and candidate for an MS in Financial Technology &amp; Analytics at UT Dallas (expected Dec 2029).</p>
+
+        <h3>Selected impact</h3>
+        <ul>
+          <li>Designed the Margin What-If engine that lets <span class="ph">[X%]</span> of pro users model margin before trading; <span class="ph">[margin calls / support contacts down X%]</span>. <span class="note">Exhibit: usage report confirmed by a VP</span></li>
+          <li>Built Quick Locates, cutting short-sale locate time from <span class="ph">[X min to Y s]</span> for <span class="ph">[N]</span> traders a day and closing a feature gap with Interactive Brokers noted in <span class="ph">[external platform review]</span>.</li>
+          <li>Led <span class="ph">[N]</span> engineers to ship <span class="ph">[AI analytics feature]</span>, with <span class="ph">[measured result]</span>.</li>
+          <li>Inventor on <span class="ph">[2]</span> patent applications: <span class="ph">[titles, numbers]</span>.</li>
+        </ul>
+
+        <h3>Experience</h3>
+        <div class="role"><span>Fidelity Investments · <span class="ph">[L6 title]</span>, Trader+</span><span><span class="ph">[Feb 2023 or 2024]</span> – present</span></div>
+        <ul>
+          <li>Scope: <span class="ph">[team size]</span>; <span class="ph">[N]</span> teams depend on the risk and margin services I own; <span class="ph">[business line, user base]</span>.</li>
+          <li>Architecture and roadmap owner for <span class="ph">[area]</span>; mentor to <span class="ph">[N]</span> engineers.</li>
+        </ul>
+        <div class="role"><span><span class="ph">[Earlier employer]</span> · <span class="ph">[title]</span></span><span><span class="ph">[dates]</span></span></div>
+        <ul><li><span class="ph">[One or two impact lines with numbers]</span></li></ul>
+
+        <h3>Publications</h3>
+        <ul>
+          <li><span class="ph">[Real-time margin what-if computation for retail professional traders]</span>, <span class="ph">[venue]</span>, 2027.</li>
+          <li><span class="ph">[With Prof. X, UT Dallas] [Stress-testing margin accounts with machine learning on public data]</span>, <span class="ph">[venue]</span>, 2028.</li>
+          <li><span class="ph">[SSRN working paper title]</span>, 2027 · <span class="ph">[N]</span> citations.</li>
+        </ul>
+
+        <h3>Peer review and judging</h3>
+        <ul>
+          <li>Reviewer, <span class="ph">[e.g., ACM ICAIF, IEEE CIFEr, journal]</span>: <span class="ph">[30+]</span> completed reviews, 2027–2028.</li>
+          <li>Program committee, <span class="ph">[workshop, year]</span>.</li>
+          <li>Judge, <span class="ph">[national fintech hackathon or competition, year]</span>.</li>
+        </ul>
+
+        <h3>Talks · press · awards</h3>
+        <ul>
+          <li>Speaker, <span class="ph">[conference, year]</span>: <span class="ph">[title]</span>.</li>
+          <li>Featured in <span class="ph">[trade publication]</span>: <span class="ph">[headline, date]</span>.</li>
+          <li><span class="ph">[Award, awarding body, year]</span>, only if it is recognized and not pay-to-enter.</li>
+        </ul>
+
+        <h3>Education and credentials</h3>
+        <ul>
+          <li>MS, Financial Technology &amp; Analytics, UT Dallas, in progress (expected Dec 2029).</li>
+          <li>B.E., Electronics &amp; Communication, VTU, 2010.</li>
+          <li>FINRA Securities Industry Essentials (SIE), <span class="ph">[2027]</span>.</li>
+          <li>Member, IEEE and ACM.</li>
+        </ul>
+        <p class="note">Keep the technology list to one line at the end. Officers read impact, not stacks.</p>
+      </article>
+    </section>
+
+    <!-- 10 ----------------------------------------------------------- -->
+    <section class="block" id="tasks">
+      <h2><span class="num">10</span>Tasks to finish before end of 2028</h2>
+      <p class="lede">Tick tasks off as you go; progress shows in the top bar and saves in this browser. The tags show which criterion each task feeds.</p>
+      <div class="tasks" id="taskList"></div>
+    </section>
+
+    <!-- 11 ----------------------------------------------------------- -->
+    <section class="block" id="template">
+      <h2><span class="num">11</span>Petition template, built around the 2026 denial reasons</h2>
+      <p class="lede">A skeleton of the petition letter, exhibit index and expert letter, for drafting with your attorney. Each red box names the 2026 reason for denial that the section has to answer.</p>
+      <div class="doc-tools">
+        <button class="btn" data-copy="petitionDoc">Copy as text</button>
+        <span class="copied" id="petitionDoc-copied"></span>
+      </div>
+      <div class="panel template" id="petitionDoc">
+        <div class="tpl-sec">
+          <h4>Part A · Petition letter</h4>
+          <p><b>Re:</b> Form I-140, Immigrant Petition for Alien Worker. Classification: Alien of Extraordinary Ability, INA § 203(b)(1)(A); 8 C.F.R. § 204.5(h). Beneficiary and petitioner: Vishwa Shambhulingappa (self-petition). Field: software engineering for securities trading platforms (financial technology). Premium processing requested (Form I-907).</p>
+        </div>
+
+        <div class="tpl-sec">
+          <h4>I. Introduction and summary of eligibility</h4>
+          <p>One page. Who you are, your field, your niche statement (section 4), and a table listing each claimed criterion with its exhibit numbers.</p>
+          <blockquote>Mr. Shambhulingappa is among the small percentage of engineers who have risen to the very top of software engineering for securities trading platforms. His real-time margin and short-sale analytics give <span class="ph">[N]</span> professional traders pre-trade risk tools <span class="ph">[previously available mainly on institutional platforms]</span>. He meets <span class="ph">[five]</span> of the ten regulatory criteria, and the record as a whole shows sustained national acclaim.</blockquote>
+          <div class="guard">Claim only the criteria you can prove. A weak sixth criterion invites doubt about the five strong ones.</div>
+        </div>
+
+        <div class="tpl-sec">
+          <h4>II. The field, and why it matters</h4>
+          <ul>
+            <li>How pro-trader platforms work; what margin, short-sale locates and pre-trade risk are, and why errors are expensive.</li>
+            <li>Fidelity's standing: scale, rankings, public recognition of the platform. <i>Prove "distinguished"; don't assume it.</i></li>
+            <li>The competitive gap with institutional platforms that your work closes.</li>
+          </ul>
+          <div class="guard">Define the field honestly and broadly. A field narrowed so far that you're the only one in it gets rejected.</div>
+        </div>
+
+        <div class="tpl-sec">
+          <h4>III. Legal standard</h4>
+          <ul>
+            <li>INA § 203(b)(1)(A); 8 C.F.R. § 204.5(h)(2)–(5).</li>
+            <li><i>Kazarian v. USCIS</i>, 596 F.3d 1115 (9th Cir. 2010): step one counts the criteria, step two weighs the whole record in a final merits determination.</li>
+            <li><i>Matter of Chawathe</i>, 25 I&amp;N Dec. 369 (AAO 2010): the standard is preponderance of the evidence ("more likely than not").</li>
+            <li>USCIS Policy Manual, Vol. 6, Part F, Ch. 2, including the Oct 2024 clarifications.</li>
+          </ul>
+        </div>
+
+        <div class="tpl-sec">
+          <h4>IV. Part one: the regulatory criteria (one subsection each)</h4>
+          <p>Use the same four steps for every criterion: <b>the rule → the evidence → why it meets the rule → exhibits</b>.</p>
+          <ol>
+            <li><b>Judging, (h)(3)(iv).</b> Table of venue, prestige evidence, date and number of reviews completed. Include confirmation emails and dashboard screenshots.
+              <div class="guard">Prove the reviews were completed, not just invited. Show the venue's standing (acceptance rate, sponsor, citations).</div></li>
+            <li><b>Scholarly articles, (h)(3)(vi).</b> Each article, its venue, peer-review policy, audience and citations.
+              <div class="guard">No predatory journals. Show that the venue is professional or scholarly, and that publication dates span more than one year.</div></li>
+            <li><b>Leading or critical role, (h)(3)(viii).</b> Org chart, scope, the counterfactual, metrics, and why Fidelity is distinguished.
+              <div class="guard">Place the team inside the company with numbers. Letters must give specifics, not adjectives.</div></li>
+            <li><b>High salary, (h)(3)(ix).</b> W-2s and offer letter against three matched sources: OFLC level IV, BLS 90th percentile, and a credible survey, all at the same level and metro area.
+              <div class="guard">Same comparison group. No Glassdoor. Total compensation shown both ways.</div></li>
+            <li><b>Original contributions of major significance, (h)(3)(v).</b> For each contribution: what was new, evidence of use outside your team, metrics, patents, citations, and independent letters.
+              <div class="guard">The 2026 AAO standard: activity is not significance. Show adoption, use across the field, or influence on others, and corroborate each letter with a document.</div></li>
+            <li><b>Stretch (include only if strong): published material, (h)(3)(iii), and awards, (h)(3)(i).</b>
+              <div class="guard">Articles must be about you, with author and date and circulation proof. Awards need their selection criteria and national recognition.</div></li>
+          </ol>
+        </div>
+
+        <div class="tpl-sec">
+          <h4>V. Part two: final merits, sustained acclaim at the top of the field</h4>
+          <ul>
+            <li>A timeline from 2023 to 2028 showing acclaim building every year, not in one burst.</li>
+            <li>A comparison with the <i>top</i> of the field: senior engineers at leading brokerages and trading firms, not average peers.</li>
+            <li>Independent corroboration: citations, external reviews, press, people using your work outside Fidelity.</li>
+            <li>How the criteria reinforce each other: the same contribution seen through papers, adoption, press and letters.</li>
+          </ul>
+          <div class="guard">The most common 2026 dismissal: three criteria met, final merits failed. Write this section as the main argument, not an afterthought.</div>
+        </div>
+
+        <div class="tpl-sec">
+          <h4>VI. Continued work in the field and benefit to the US</h4>
+          <p>8 C.F.R. § 204.5(h)(5): clear evidence that you will continue working in your area of expertise in the US, such as a statement of plans and supporting letters or offers. Add the prospective benefit to the US: market integrity, investor protection, keeping US platforms competitive.</p>
+          <div class="guard">This must be truthful. Settle the May 2030 India plan with your attorney before you write it.</div>
+        </div>
+
+        <div class="tpl-sec">
+          <h4>VII. Conclusion</h4>
+          <p>One paragraph restating the criteria met and the final-merits finding requested.</p>
+        </div>
+
+        <div class="tpl-sec">
+          <h4>Part B · Exhibit index</h4>
+          <ol>
+            <li>Identity and status: passport, I-94, H-1B approvals, prior I-140 approval (for priority-date retention).</li>
+            <li>Resume; Google Scholar and SSRN profile printouts.</li>
+            <li>Letters: 6–8 signed, of which ≥ half independent, each with the writer's CV.</li>
+            <li>Judging evidence by venue.</li>
+            <li>Articles with venue evidence and citation reports.</li>
+            <li>Critical-role package: org chart, promotion letter, VP letter, metrics report.</li>
+            <li>Original-contribution package: patents, adoption data, external reviews, open-source statistics.</li>
+            <li>Salary package: W-2s, offer letter, three matched comparisons.</li>
+            <li>Published material and awards (if claimed): full articles, circulation data, award criteria.</li>
+            <li>Statement of plans and evidence of continued work.</li>
+          </ol>
+        </div>
+
+        <div class="tpl-sec">
+          <h4>Part C · Expert letter structure (writers use their own words)</h4>
+          <ol>
+            <li>The writer's credentials, and how they know your work. Independent writers know you through papers, reviews or talks, not shared employment.</li>
+            <li>The problem in the field before your contribution.</li>
+            <li>What you did that was new, in specific technical terms.</li>
+            <li>Evidence of impact the writer has seen: adoption, citations, use at their own firm, influence on practice.</li>
+            <li>How you compare with the top of the field.</li>
+            <li>Signature, date, contact details, CV attached.</li>
+          </ol>
+          <div class="guard">Templated letters with identical phrasing get discounted. Give writers a fact sheet, not a draft.</div>
+        </div>
+
+        <div class="tpl-sec">
+          <h4>Part D · RFE kit, ready before filing (30-day windows)</h4>
+          <ul>
+            <li>A second independent letter for each core criterion, held in reserve.</li>
+            <li>Raw data behind every metric: dashboards, exports, a sign-off from a manager.</li>
+            <li>Venue-prestige evidence for each journal and conference you reviewed for.</li>
+            <li>A comparison memo against top-of-field peers, updated monthly until the decision.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sources ------------------------------------------------------ -->
+    <section class="block sources" id="sources">
+      <h2>Sources</h2>
+      <p class="lede">Read on 8 Dec 2026. Most are law-firm or consultant summaries, not primary USCIS documents, and the approved cases are self-reported marketing.</p>
+      <ol>
+        <li><a href="https://immigrationvisaattorney.com/new-leadership-new-eb-1a-trends/">EB-1A approval rate falls to 32% in 2026, Shihab Burke LLC</a>: quarterly rates FY2025–FY2026</li>
+        <li><a href="https://www.wegreened.com/News/new-trends-i-140-fy2026-q3">New trends in I-140 petitions for FY2026 Q3, WeGreened</a>: approvals and denials, NIW comparison</li>
+        <li><a href="https://www.rnlawgroup.com/uscis-shortens-rfe-response-times-how-the-august-5-2026-policy-affects-eb-1a-and-eb-2-niw-cases/">USCIS shortens RFE response times (PA-2026-05), Reddy Neumann Brown</a></li>
+        <li><a href="https://natlawreview.com/article/uscis-updates-policy-manual-clarify-types-evidence-may-be-considered-eb-1a">USCIS updates Policy Manual on EB-1A evidence (Oct 2024), Ogletree via National Law Review</a></li>
+        <li><a href="https://www.fraserpllc.com/news-insights/aao-eb1a-niw-original-contributions-proposed-endeavors">AAO decisions in 2026: original contributions, Fraser PLLC</a></li>
+        <li><a href="https://greencard.writewing.in/eb1a-aao-dismissals-2026-final-merits-standard/">What five 2026 EB-1A AAO dismissals reveal, Writewing</a></li>
+        <li><a href="https://thepenglaw.com/blog/eb1a-case-fintech-engineer">Fintech software engineer approved for EB-1A, Peng Law</a></li>
+        <li><a href="https://www.lisonbeeimmigrationlaw.com/post/eb-1a-success-story-for-an-ai--ml-expert-in-e-commerce-platforms-and-computing-devices">EB-1A success story, AI/ML expert, Lisonbee Immigration Law</a></li>
+        <li><a href="https://greencard.writewing.in/eb-1a-ad-pacing-software-engineer/">EB-1A ad-pacing software engineer appeal, Writewing</a></li>
+        <li><a href="https://opensphere.ai/success-stories/no-phd.-no-patents.-no-problem.-how-we-got-a-350k-tech-executive-eb-1a-approved-on-6-criteria">$350K tech executive approved on 6 criteria, OpenSphere</a></li>
+        <li><a href="https://www.visaverge.com/green-cards/eb1-green-card/eb-1a-processing-times-approval-rates-2026/">EB-1A processing times and approval rates 2026, VisaVerge</a>: premium processing fee and timing</li>
+        <li><a href="https://uscis.gov/sites/default/files/err/B2%20-%20Aliens%20with%20Extraordinary%20Ability/Decisions_Issued_in_2021/APR212021_03B2203.pdf">AAO non-precedent decision, Apr 2021</a> and <a href="https://uscis.gov/sites/default/files/err/B2%20-%20Aliens%20with%20Extraordinary%20Ability/Decisions_Issued_in_2024/DEC182024_01B2203.pdf">Dec 2024</a>: salary comparison groups; Glassdoor rejected</li>
+        <li><a href="https://eb1aconsultant.substack.com/p/eb1a-membership-criterion-whats-really">EB-1A membership criterion: what's really accepted</a> and <a href="https://greencardguide.ai/blog/eb1a-memberships-that-qualify">Which memberships qualify</a>: IEEE Senior Member contested</li>
+        <li>Your project files: Focus Plan 2027 to 2030; 42-Month No-Regret Plan; SDAR vs FinTech comparison; resume (Dec 2026).</li>
+      </ol>
+      <p class="foot">Built 8 Dec 2026 as part of the Focus Board. Statuses and ticked tasks save in this browser only.</p>
+    </section>
+  </main>
+</div>
+
+<script src="eb1a.js"></script>
+</body>
+</html>
