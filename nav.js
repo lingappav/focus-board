@@ -13,6 +13,8 @@
     ['plan-a.html', 'Route'],
     ['board.html', 'Workboard'],
     ['eb1a.html', 'EB-1A case lab'],
+    ['eb1a-plan.html', 'EB-1A top 5 plan'],
+    ['masters.html', 'Masters checklist'],
   ];
   // reading order for the links at the foot of each page
   const ORDER = [
@@ -20,6 +22,8 @@
     ['plan-a.html', 'Engineering: route to the green card', 'eng'],
     ['board.html', 'Engineering: workboard', 'eng'],
     ['eb1a.html', 'Engineering: EB-1A case lab', 'eng'],
+    ['eb1a-plan.html', 'Engineering: EB-1A top 5 plan', 'eng'],
+    ['masters.html', 'Engineering: masters checklist', 'eng'],
     ['plan-b.html', 'Passion', 'passion'],
     ['plan-c.html', 'Politics', 'politics'],
     ['full-circle.html', 'Story, family and questions', 'goal'],
